@@ -40,7 +40,7 @@ export const education = [
     short: 'SRMCEM',
     place: 'Lucknow, Uttar Pradesh',
     degree: 'B.Tech. in Computer Science & Engineering — Specialization: Data Science',
-    period: '2023 – Present',
+    period: '2024 – Present',
     score: 'Undergraduate',
   },
   {
@@ -466,7 +466,7 @@ export const seasons: Season[] = [
   {
     number: 2,
     title: 'Enter: Data Science',
-    period: '2023 – Present',
+    period: '2024 – Present',
     synopsis: 'B.Tech in Computer Science & Engineering (Data Science) at SRMCEM, Lucknow.',
     episodes: [
       {
@@ -474,7 +474,7 @@ export const seasons: Season[] = [
         title: 'The Engineer',
         description: 'B.Tech CSE with a specialization in Data Science at Shri Ramswaroop Memorial College of Engineering and Management.',
         tags: ['B.Tech', 'CSE', 'Data Science'],
-        runtime: '2023 – Present',
+        runtime: '2024 – Present',
         palette: indigo,
       },
       {
@@ -599,7 +599,7 @@ export const introSlides: IntroSlide[] = [
   {
     kicker: 'Education',
     title: 'B.Tech · CSE (Data Science)',
-    lines: ['SRMCEM, Lucknow', '2023 – Present'],
+    lines: ['SRMCEM, Lucknow', '2024 – Present'],
     chips: ['Data Science'],
   },
   {
@@ -674,4 +674,3 @@ export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: s
   moments: { nav: 'Moments', card: 'Leadership', meta: `${achievements.length} Moments`, palette: violet },
   story: { nav: 'Resume', card: 'The Full Story', meta: 'Resume • View & download', palette: indigo },
 };
-
